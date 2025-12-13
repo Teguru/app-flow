@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "expo-app-flow",
+    "slug": "expo-app-flow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/react-logo@2x.png",
+    "scheme": "expoappflow",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/react-logo@2x.png",
+        "backgroundImage": "./assets/images/react-logo@2x.png",
+        "monochromeImage": "./assets/images/react-logo@2x.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/react-logo@2x.png",
+          "imageWidth": 350,
+          "resizeMode": "contain",
+          "backgroundColor": "#2b7fff",
+          "dark": {
+            "backgroundColor": "#2b7fff"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
